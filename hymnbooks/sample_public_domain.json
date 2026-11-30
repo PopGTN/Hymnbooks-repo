@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Amazing grace! how sweet the sound",
+    "author": "John Newton (1779)",
+    "meter": "C.M.",
+    "tuneName": "New Britain",
+    "verses": [
+      ["Amazing grace! how sweet the sound", "That saved a wretch like me!", "I once was lost, but now am found,", "Was blind, but now I see."],
+      ["'Twas grace that taught my heart to fear,", "And grace my fears relieved;", "How precious did that grace appear", "The hour I first believed!"],
+      ["Through many dangers, toils and snares,", "I have already come;", "'Tis grace hath brought me safe thus far,", "And grace will lead me home."]
+    ],
+    "chorus": [],
+    "addedChorus": []
+  },
+  {
+    "id": 2,
+    "title": "Rock of Ages, cleft for me",
+    "author": "Augustus M. Toplady (1776)",
+    "meter": "7.7.7.7.7.7.",
+    "tuneName": "Toplady",
+    "verses": [
+      ["Rock of Ages, cleft for me,", "Let me hide myself in Thee;", "Let the water and the blood,", "From Thy riven side which flowed,", "Be of sin the double cure,", "Cleanse me from its guilt and power."],
+      ["Not the labours of my hands", "Can fulfil Thy law's demands;", "Could my zeal no respite know,", "Could my tears for ever flow,", "All for sin could not atone;", "Thou must save, and Thou alone."]
+    ],
+    "chorus": [],
+    "addedChorus": []
+  },
+  {
+    "id": 3,
+    "title": "Blessed assurance, Jesus is mine",
+    "author": "Fanny J. Crosby (1873)",
+    "meter": "9.10.9.9. with refrain",
+    "tuneName": "Assurance",
+    "verses": [
+      ["Blessed assurance, Jesus is mine!", "O what a foretaste of glory divine!", "Heir of salvation, purchase of God,", "Born of His Spirit, washed in His blood."],
+      ["Perfect submission, perfect delight,", "Visions of rapture now burst on my sight;", "Angels descending bring from above", "Echoes of mercy, whispers of love."]
+    ],
+    "chorus": ["This is my story, this is my song,", "Praising my Saviour all the day long;", "This is my story, this is my song,", "Praising my Saviour all the day long."],
+    "addedChorus": []
+  }
+]

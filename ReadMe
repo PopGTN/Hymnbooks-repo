@@ -1,3 +1,36 @@
-# Hymn books
+# Hymn books: test repository for Basic Bible
 
-This is a collection of  hymns books I found that where made in json files.
+A hymnal repository for testing the Basic Bible app's hymn book downloader.
+Format: see `bible-data/docs/repositories.md`.
+
+Index address to paste in the app
+(Hymns → Hymn books → Manage repositories → Add repository):
+
+    https://raw.githubusercontent.com/PopGTN/Hymnbooks-repo/main/index.json
+
+## Layout
+
+    books.json     metadata for every book (title, publisher, language, rightsStatus, ...)
+    hymnbooks/     source files, legacy format (bare list of hymns). Never modified by the build.
+    hymnals/       built books: hymnal v1 format, gzipped. Generated, don't edit by hand.
+    index.json     the repository index. Generated, don't edit by hand.
+    build.py       builds hymnals/ and index.json from books.json + hymnbooks/
+
+## Rebuild after any change
+
+    python3 build.py                                    # URLs point at GitHub raw
+    python3 build.py --base-url http://localhost:8000/  # local testing
+
+Then commit `index.json` and `hymnals/` together, because the checksums in the index must match
+the files. For local testing, run `python3 -m http.server 8000` in this folder and add
+`http://localhost:8000/index.json` in the app.
+
+## What it covers
+
+- `sample-public-domain`: 3 public-domain hymns, `public_domain`, downloadable. Tests the download path.
+- `bhb`, `nbhb`: `permission_granted` (John Ritchie Ltd, app use only), downloadable.
+- everything else: `unclear`. Listed in the app but can't be downloaded (tests that path).
+- `withdrawn-example` in `withdrawn`: tests the withdrawn handling.
+
+To add a book, put its file in `hymnbooks/`, add an entry to `books.json`, and rebuild.
+To take one down, remove it from `books.json`, add its id to `withdrawn`, and rebuild.
