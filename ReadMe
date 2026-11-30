@@ -29,7 +29,8 @@ the files. For local testing, run `python3 -m http.server 8000` in this folder a
 
 - `sample-public-domain`: 3 public-domain hymns, `public_domain`, downloadable. Tests the download path.
 - `bhb`, `nbhb`: `permission_granted` (John Ritchie Ltd, app use only), downloadable.
-- everything else: `unclear`. Listed in the app but can't be downloaded (tests that path).
+- everything else: no `rightsStatus` (rights not checked yet). Downloadable. Setting a book to
+  `unclear` makes the app list it without allowing download.
 - `withdrawn-example` in `withdrawn`: tests the withdrawn handling.
 
 To add a book, put its file in `hymnbooks/`, add an entry to `books.json`, and rebuild.
